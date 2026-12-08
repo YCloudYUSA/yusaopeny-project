@@ -4,7 +4,7 @@
    "type": "project",
    "license": "GPL-2.0-or-later",
    "require": {
-      "ycloudyusa/yusaopeny": "^12.0.0.0@alpha",
+      "ycloudyusa/yusaopeny": "dev-d12-alpha",
       "cweagans/composer-patches": "^1.0 || ^2.0",
       "drush/drush": "14.x-dev",
       "drupal/core": "^12",

@@ -1,0 +1,64 @@
+diff --git a/modules/search_api_db/search_api_db.info.yml b/modules/search_api_db/search_api_db.info.yml
+index bd9bf25..53149b0 100644
+--- a/modules/search_api_db/search_api_db.info.yml
++++ b/modules/search_api_db/search_api_db.info.yml
+@@ -2,7 +2,7 @@ type: module
+ name: Database Search
+ description: Offers an implementation of the Search API that uses database tables for indexing content.
+ package: Search
+-core_version_requirement: ^10.2 || ^11
++core_version_requirement: ^10.2 || ^11 || ^12
+ dependencies:
+   - search_api:search_api
+ 
+diff --git a/modules/search_api_db/search_api_db_defaults/search_api_db_defaults.info.yml b/modules/search_api_db/search_api_db_defaults/search_api_db_defaults.info.yml
+index 26bbdf8..1ff4be3 100644
+--- a/modules/search_api_db/search_api_db_defaults/search_api_db_defaults.info.yml
++++ b/modules/search_api_db/search_api_db_defaults/search_api_db_defaults.info.yml
+@@ -2,7 +2,7 @@ type: module
+ name: Database Search Defaults
+ description: Enable this module for a best-practice default setup of Search API with the Database backend. After installation it is recommended to uninstall this module again for performance reasons. The provided configuration will not be removed.
+ package: Search
+-core_version_requirement: ^10.2 || ^11
++core_version_requirement: ^10.2 || ^11 || ^12
+ dependencies:
+   - drupal:comment
+   - drupal:field
+diff --git a/src/Plugin/views/field/SearchApiFieldTrait.php b/src/Plugin/views/field/SearchApiFieldTrait.php
+index aed4ae3..3c301f2 100644
+--- a/src/Plugin/views/field/SearchApiFieldTrait.php
++++ b/src/Plugin/views/field/SearchApiFieldTrait.php
+@@ -124,13 +124,6 @@ trait SearchApiFieldTrait {
+    */
+   protected $typedDataManager;
+ 
+-  /**
+-   * The entity type manager.
+-   *
+-   * @var \Drupal\Core\Entity\EntityTypeManagerInterface
+-   */
+-  protected $entityTypeManager;
+-
+   /**
+    * Static cache for whether the number of displayed values should be limited.
+    *
+@@ -171,7 +164,7 @@ trait SearchApiFieldTrait {
+    *   The entity type manager.
+    */
+   public function getEntityTypeManager() {
+-    return $this->entityTypeManager ?: \Drupal::entityTypeManager();
++    return $this->entityTypeManager ?? \Drupal::entityTypeManager();
+   }
+ 
+   /**
+@@ -183,7 +176,9 @@ trait SearchApiFieldTrait {
+    * @return $this
+    */
+   public function setEntityTypeManager(EntityTypeManagerInterface $entity_type_manager) {
+-    $this->entityTypeManager = $entity_type_manager;
++    if (property_exists($this, 'entityTypeManager')) {
++      $this->entityTypeManager = $entity_type_manager;
++    }
+     return $this;
+   }
+ 

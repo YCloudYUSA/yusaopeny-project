@@ -20,6 +20,7 @@
       "drupal/metatag": "~2.2.8",
       "drupal/paragraphs": "1.x-dev",
       "drupal/redirect": "1.x-dev",
+      "drupal/search_api": "^1.44.0",
       "drupal/search_api_solr": "4.4.x-dev",
       "drupal/token_filter": "2.x-dev",
       "drupal/csv_serialization": "dev-3629655-drupal-12-compatibility-4-x#cfc71af4685f456de148f4634edcc5ebd7d213c9 as 4.1.0",
@@ -431,8 +432,7 @@
             "Add the SchemaPropertyType attribute class and pass it to the plugin manager, so drush si does not stop with PropertyTypeManager only supports annotation-based discovery on core 12 (the plugin classes keep their annotations, which core 12 still reads while the annotation class is given)": "patches/schema_metatag/property-type-attribute.patch"
          },
          "drupal/search_api": {
-            "#3209441 Excerpt fields are not rendered for anonymous users (merge request 178, rebased on search_api 1.43.0; includes the fix of #3284807)": "patches/search_api/3209441-search-excerpt-caching-mr178-rebased-1.43.0.patch",
-            "#3630149 Admit core 12 in the two search_api_db info files and stop SearchApiFieldTrait declaring the untyped entityTypeManager property that core 12 BulkForm types (the hunks of upstream commit bc6800cd in 8.x-1.x, after the 1.43.0 release)": "patches/search_api/3630149-d12-info-files-and-views-trait.patch"
+            "#3209441 Excerpt fields are not rendered for anonymous users (merge request 178, applies on search_api 1.44.0; includes the fix of #3284807)": "patches/search_api/3209441-search-excerpt-caching-mr178-1.44.0.patch"
          },
          "drupal/search_api_solr": {
             "Mark search_api_solr_requirements() with #[LegacyRequirementsHook] and call it from runtime and install requirements classes, so drush en of any module does not stop with Class \"search_api_solr_requirements\" does not exist": "patches/search_api_solr/requirements-legacy-attribute.patch",

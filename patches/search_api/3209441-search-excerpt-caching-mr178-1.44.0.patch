@@ -1,8 +1,8 @@
 diff --git a/src/Hook/SearchApiHooks.php b/src/Hook/SearchApiHooks.php
-index a5533f5..00f2020 100644
+index c7ce46e0c2ea13a020811c599f3aed41367281ea..524fa14ae159c172b832558117ce8830bbb504bf 100644
 --- a/src/Hook/SearchApiHooks.php
 +++ b/src/Hook/SearchApiHooks.php
-@@ -640,16 +640,20 @@ class SearchApiHooks {
+@@ -644,16 +644,20 @@ class SearchApiHooks {
    #[Hook('entity_view')]
    public function entityView(array &$build, EntityInterface $entity, EntityViewDisplayInterface $display, $view_mode): void {
      $excerpt_component = $display->getComponent('search_api_excerpt');
@@ -27,7 +27,7 @@ index a5533f5..00f2020 100644
      }
    }
 diff --git a/src/Plugin/views/ResultRow.php b/src/Plugin/views/ResultRow.php
-index 6d6e1d0..27b8599 100644
+index 6d6e1d08d916c7d644b557353783068cb0675bd9..27b85992aad14bab09291d1c135ceec25c7e47ff 100644
 --- a/src/Plugin/views/ResultRow.php
 +++ b/src/Plugin/views/ResultRow.php
 @@ -85,8 +85,16 @@ class ResultRow extends ViewsResultRow {
@@ -50,7 +50,7 @@ index 6d6e1d0..27b8599 100644
  
    /**
 diff --git a/src/Plugin/views/cache/SearchApiCachePluginTrait.php b/src/Plugin/views/cache/SearchApiCachePluginTrait.php
-index e8247f3..bdc3f4f 100644
+index 8e7c72b30ff2f8af1111b3ec31847b1c1d59f6d6..5c77ec5bb333386f3569a4800cb9592fa440ef8c 100644
 --- a/src/Plugin/views/cache/SearchApiCachePluginTrait.php
 +++ b/src/Plugin/views/cache/SearchApiCachePluginTrait.php
 @@ -9,9 +9,12 @@ use Drupal\Core\Cache\CacheBackendInterface;
@@ -66,7 +66,7 @@ index e8247f3..bdc3f4f 100644
  
  /**
   * Provides a trait to use in Views cache plugins for Search API queries.
-@@ -277,6 +280,58 @@ trait SearchApiCachePluginTrait {
+@@ -280,6 +283,58 @@ trait SearchApiCachePluginTrait {
      );
    }
  
@@ -126,7 +126,7 @@ index e8247f3..bdc3f4f 100644
     * Retrieves the view to which this plugin belongs.
     *
 diff --git a/src/Plugin/views/cache/SearchApiTagCache.php b/src/Plugin/views/cache/SearchApiTagCache.php
-index 4dd7171..9b053b2 100644
+index 5f0f1e7a171614672ac4839220120434a9a35ce9..884346ff1fbb3638c5ca88fee76062fcb95a6bc0 100644
 --- a/src/Plugin/views/cache/SearchApiTagCache.php
 +++ b/src/Plugin/views/cache/SearchApiTagCache.php
 @@ -74,13 +74,6 @@ class SearchApiTagCache extends Tag {
@@ -144,13 +144,13 @@ index 4dd7171..9b053b2 100644
     * {@inheritdoc}
     */
 diff --git a/src/Plugin/views/cache/SearchApiTimeTagCache.php b/src/Plugin/views/cache/SearchApiTimeTagCache.php
-index b07fc65..011a817 100644
+index 24494da56d9ecd19e994eeecc1d5e8d052cc40fa..4f1ab802ab5ea7ec4ff801b4c28116f887fbe72a 100644
 --- a/src/Plugin/views/cache/SearchApiTimeTagCache.php
 +++ b/src/Plugin/views/cache/SearchApiTimeTagCache.php
-@@ -6,7 +6,7 @@ use Drupal\views\Attribute\ViewsCache;
- use Drupal\Core\Cache\Cache;
+@@ -6,7 +6,7 @@ use Drupal\Core\Cache\Cache;
  use Drupal\Core\Entity\EntityInterface;
  use Drupal\Core\StringTranslation\TranslatableMarkup;
+ use Drupal\views\Attribute\ViewsCache;
 -use Drupal\views\Plugin\views\cache\Time;
 +use Drupal\views\Plugin\views\cache\CachePluginBase;
  use Drupal\views\ResultRow;
@@ -164,7 +164,7 @@ index b07fc65..011a817 100644
 +class SearchApiTimeTagCache extends SearchApiTimeCache {
 +
 +  /**
-+   * {@inheritDoc}
++   * {@inheritdoc}
 +   */
 +  public function getCacheTags(): array {
 +    return CachePluginBase::getCacheTags();
@@ -173,7 +173,7 @@ index b07fc65..011a817 100644
    /**
     * {@inheritdoc}
 diff --git a/src/Plugin/views/row/SearchApiRow.php b/src/Plugin/views/row/SearchApiRow.php
-index 9a609e7..205b3b1 100644
+index 9a609e719181398f80b556038525039bc15b4728..205b3b17cc7cdcaa4af4cc18a32d1b4b4ff9ebe8 100644
 --- a/src/Plugin/views/row/SearchApiRow.php
 +++ b/src/Plugin/views/row/SearchApiRow.php
 @@ -251,6 +251,11 @@ class SearchApiRow extends RowPluginBase {

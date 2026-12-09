@@ -402,7 +402,8 @@
             "Add ^12 to core_version_requirement of entity_clone and entity_clone_extras, which the merge request branch still limits to ^10.3 || ^11, so core 12 does not refuse to install them": "patches/entity_clone/admit-core-12.patch"
          },
          "drupal/focal_point": {
-            "Declare core/once for the drupal.focal_point library, whose script calls once() without declaring it, so the script is not output before once on core 12": "patches/focal_point/library-once-dependency.patch"
+            "Declare core/once for the drupal.focal_point library, whose script calls once() without declaring it, so the script is not output before once on core 12": "patches/focal_point/library-once-dependency.patch",
+            "Issue #3634508: Cast the focal point and the image size to the types that FocalPointManager::saveCropEntity() declares, so the strict_types call in FocalPointEntityHooks does not throw a TypeError on every image save": "patches/focal_point/cast-crop-arguments.patch"
          },
          "drupal/geolocation": {
             "Take the RequirementSeverity enum in the hook_requirements() of the submodule .install files where core 12 no longer defines REQUIREMENT_OK, REQUIREMENT_WARNING and REQUIREMENT_ERROR, and mark geolocation_google_maps_requirements() with #[LegacyRequirementsHook], so /admin/reports/status answers and drush en of any module does not stop with Class \"geolocation_google_maps_requirements\" does not exist": "patches/geolocation/requirements-severity-and-legacy-attribute.patch"

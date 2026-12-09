@@ -4,39 +4,216 @@
    "type": "project",
    "license": "GPL-2.0-or-later",
    "require": {
-      "ycloudyusa/yusaopeny": "^11.4.0 || dev-main",
+      "ycloudyusa/yusaopeny": "^12 || dev-main",
       "cweagans/composer-patches": "^1.0 || ^2.0",
-      "drush/drush": "^13"
-   },
-   "require-dev": {
-      "ymcatwincities/openy-docksal": "dev-master",
-      "ymcatwincities/openy-cibox-vm": "dev-master",
-      "consolidation/robo": "^4 || ~5.0",
-      "podarok/openy-cibox-build": "dev-main"
+      "drush/drush": "14.x-dev",
+      "drupal/core": "^12",
+      "drupal/datetime_flatpickr": "^3.0",
+      "drupal/rabbit_hole": "1.x-dev",
+      "drupal/address": "2.1.x-dev",
+      "drupal/ckeditor5_paste_filter": "1.1.x-dev",
+      "drupal/dropzonejs": "2.x-dev",
+      "library-dropzone/dropzone": "5.9.3",
+      "drupal/entity": "1.x-dev",
+      "drupal/exif_orientation": "1.x-dev",
+      "drupal/jquery_ui": "1.x-dev",
+      "drupal/metatag": "~2.2.8",
+      "drupal/paragraphs": "1.x-dev",
+      "drupal/redirect": "1.x-dev",
+      "drupal/search_api": "^1.44.0",
+      "drupal/search_api_solr": "4.4.x-dev",
+      "drupal/token_filter": "2.x-dev",
+      "drupal/csv_serialization": "dev-3629655-drupal-12-compatibility-4-x#cfc71af4685f456de148f4634edcc5ebd7d213c9 as 4.1.0",
+      "drupal/easy_breadcrumb": "dev-d12#63d73e791d417badb82cfc231478e17437b7651c as 2.1.0",
+      "drupal/editor_advanced_link": "dev-3622548-drupal-12-compatibility-2-3-x#69579a48a6ac2373949cd29845abbade332ba500 as 2.4.0",
+      "drupal/protected_pages": "dev-3617359-d12-update#ef1564bb5f597250e81e5b1cf743036851b50768 as 3.1.0",
+      "drupal/svg_image": "dev-3603443-automated-drupal-12#8da15c31e626d346d1586151cdc2d60e10ac312a as 3.3.0",
+      "drupal/addtoany": "dev-3629641-drupal-12-compatibility#03fd2c1d6e07d60a9b60d9610193a982d21c0dd5 as 2.1.0",
+      "drupal/entity_clone": "dev-project-update-bot-only#33db72d47be3f40fb83e41dcd2e6bf0dbff33c9e as 2.3.0",
+      "drupal/node_revision_delete": "dev-project-update-bot-only#cdfb850164a052b2773f747d029bcfd47a5acffb as 2.2.0",
+      "drupal/views_data_export": "dev-3456943-php-attributes#79edfe845b243c3bbc05a56bd65cb5bc828e11fd as 1.11.0",
+      "drupal/bootstrap_layout_builder": "2.3.0",
+      "drupal/datalayer": "2.2.0",
+      "drupal/layout_builder_blocks": "1.2.0",
+      "drupal/crop": "dev-3596855-d12-readiness#1e3900b27160cef058a98feeb52ece1e6878f793 as 2.7.0",
+      "drupal/focal_point": "dev-3634508-drupal-12-readiness#5be29b6099103667990ea13f7a708be5b94243db as 2.2.0",
+      "drupal/image_widget_crop": "dev-project-update-bot-only#23b3ecc58950da5397af9d32fc0aca08c0de278a as 3.1.0",
+      "drupal/schema_metatag": "dev-drupal12#86f2e8f5c8ddeba479dda751cf9fe2f5f985e73e as 3.2.0",
+      "drupal/field_group": "dev-3598196-automated-drupal-12#1eba94be99374537142566e37051c6e93c4bb74b as 4.2.0",
+      "drupal/scheduler": "dev-3596057-support-attribute-discovery#2293b5b2a3bdff24e130adc5c5656f7309cda907 as 2.4.0",
+      "drupal/webform": "dev-3603992-drupal-12-keep-drupal-10#c292d23528fcec2c203d5376e2bfa280692c65c8 as 6.4.0",
+      "drupal/plugin": "2.15.0",
+      "drupal/config_update": "2.1.0",
+      "drupal/views_infinite_scroll": "2.1.0",
+      "drupal/daterange_compact": "2.2.0"
    },
    "minimum-stability": "dev",
    "prefer-stable": true,
    "repositories": [
       {
-         "type": "composer",
-         "url": "https://packages.drupal.org/8"
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/csv_serialization-3629655.git"
       },
       {
-         "type": "composer",
-         "url": "https://asset-packagist.org"
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/easy_breadcrumb-3597449.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/editor_advanced_link-3622548.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/protected_pages-3617359.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/svg_image-3603443.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/addtoany-3629641.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/entity_clone-3597662.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/node_revision_delete-3601572.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/views_data_export-3456943.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/focal_point-3634508.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/image_widget_crop-3610234.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/schema_metatag-3602680.git"
       },
       {
          "type": "package",
          "package": {
-            "name": "library-jaypan/jquery_colorpicker",
-            "version": "1.0.1",
-            "type": "drupal-library",
+            "name": "drupal/bootstrap_layout_builder",
+            "version": "2.3.0",
+            "type": "drupal-module",
+            "require": {
+               "drupal/bootstrap_styles": "^1.2.0"
+            },
             "source": {
-               "url": "https://github.com/jaypan/jquery_colorpicker",
                "type": "git",
-               "reference": "da978ae124c57817021b3166a31881876882f5f9"
+               "url": "https://git.drupalcode.org/issue/bootstrap_layout_builder-3629648.git",
+               "reference": "de9b20a1eab1b35abf9b5e41ea2cf94c535e5a00"
             }
          }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/datalayer",
+            "version": "2.2.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/datalayer-3597036.git",
+               "reference": "635c5a69da051c0ec6ce4fdd2544ee35348e0388"
+            }
+         }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/layout_builder_blocks",
+            "version": "1.2.0",
+            "type": "drupal-module",
+            "require": {
+               "drupal/bootstrap_styles": "^1.1 || ^2.0"
+            },
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/layout_builder_blocks-3599540.git",
+               "reference": "95d540eac52850c661252df1782535837639393f"
+            }
+         }
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/field_group-3598196.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/scheduler-3596057.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/webform-3603992.git"
+      },
+      {
+         "type": "vcs",
+         "url": "https://git.drupalcode.org/issue/crop-3596855.git"
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/plugin",
+            "version": "2.15.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/plugin-3624808.git",
+               "reference": "fe7054753fa5df7265fdb11756452fe9265c59fb"
+            }
+         }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/config_update",
+            "version": "2.1.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/config_update-3629653.git",
+               "reference": "e859635153499c1b903c96fb81ebfa2c39de3147"
+            }
+         }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/views_infinite_scroll",
+            "version": "2.1.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/views_infinite_scroll-3604782.git",
+               "reference": "51ae1e89c3572907be431e47030578214d12a840"
+            }
+         }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/daterange_compact",
+            "version": "2.2.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://git.drupalcode.org/issue/daterange_compact-3629657.git",
+               "reference": "6b69de6d922579c2468b85cca75388099ac93f6d"
+            }
+         }
+      },
+      {
+         "type": "composer",
+         "url": "https://packages.drupal.org/8"
       },
       {
          "type": "package",
@@ -147,32 +324,30 @@
                "type": "zip"
             }
          }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "library-dropzone/dropzone",
+            "version": "5.9.3",
+            "type": "drupal-library",
+            "dist": {
+               "url": "https://registry.npmjs.org/dropzone/-/dropzone-5.9.3.tgz",
+               "type": "tar",
+               "shasum": "b3070ae090fa48cbc04c17535635537ca72d70d6"
+            }
+         }
       }
    ],
    "scripts": {
       "post-install-cmd": [
-         "DrupalComposer\\DrupalScaffold\\Plugin::scaffold",
-         "@cibox-build",
-         "@cibox-vm",
-         "@docksal",
          "bash scripts/remove_vendor_git_folders.sh || :"
       ],
       "post-update-cmd": [
-         "DrupalComposer\\DrupalScaffold\\Plugin::scaffold",
-         "@cibox-build",
-         "@cibox-vm",
-         "@docksal",
          "bash scripts/remove_vendor_git_folders.sh || :"
-      ],
-      "cibox-build": "[ -d ./vendor/podarok/openy-cibox-build ] && (rsync -r --exclude=composer.json --exclude=.gitignore --exclude=.git ./vendor/podarok/openy-cibox-build/ ./docroot) || (rm -rf ./docroot/devops ./docroot/*.sh ./docroot/*.yml ./docroot/*.md ./docroot/ansible.cfg)",
-      "cibox-vm": "[ -d ./vendor/ymcatwincities/openy-cibox-vm ] && (rsync -r --exclude=composer.json --exclude=README.md --exclude=.gitignore --exclude=.git --exclude=LICENSE ./vendor/ymcatwincities/openy-cibox-vm/ ./) || (rm -rf cibox provisioning Vagrantfile .vagrant backup cache)",
-      "docksal": "[ -d ./vendor/ymcatwincities/openy-docksal ] && (rsync -r --exclude=composer.json --exclude=.git --exclude=README.md ./vendor/ymcatwincities/openy-docksal/ ./) || (rm -rf .docksal build.sh)"
+      ]
    },
    "extra": {
-      "installer-types": [
-         "bower-asset",
-         "npm-asset"
-      ],
       "drupal-scaffold": {
          "locations": {
             "web-root": "docroot/"
@@ -186,9 +361,7 @@
             "type:drupal-core"
          ],
          "docroot/libraries/{$name}": [
-            "type:drupal-library",
-            "type:bower-asset",
-            "type:npm-asset"
+            "type:drupal-library"
          ],
          "docroot/modules/contrib/{$name}": [
             "type:drupal-module"
@@ -203,7 +376,90 @@
             "type:drupal-drush"
          ]
       },
-      "enable-patching": true
+      "enable-patching": true,
+      "composer-exit-on-patch-failure": true,
+      "patches": {
+         "drupal/addtoany": {
+            "Register the change handler of the icon size radio buttons with .on('change', ...): the .change() shorthand is removed from jQuery 4 and only jQuery Migrate keeps it, which logs a warning on /admin/config/services/addtoany": "patches/addtoany/jquery-change-shorthand.patch"
+         },
+         "drupal/bootstrap_layout_builder": {
+            "Declare core/jquery, core/drupal and core/once for the library of the layout tab script, which uses jQuery, Drupal and once without declaring them, so the script is not output before them on core 12 (a console error on the Layout Builder form)": "patches/bootstrap_layout_builder/library-dependencies.patch"
+         },
+         "drupal/bootstrap_styles": {
+            "Declare core/jquery for the libraries whose scripts use jQuery, so the scripts are not output before jQuery on core 12 (jQuery is not defined on Layout Builder pages)": "patches/bootstrap_styles/jquery-dependency.patch"
+         },
+         "drupal/core": {
+            "Set the open property of a vertical tab's details element with prop() instead of attr(), so jQuery 4 does not warn that the boolean attribute is not set to its lowercased name": "patches/drupal/core/vertical-tabs-open-prop.patch"
+         },
+         "drupal/csv_serialization": {
+            "Use RequirementSeverity::Error in csv_serialization_requirements() where core 12 no longer defines REQUIREMENT_ERROR (fatal when the League CSV library is missing)": "patches/csv_serialization/requirement-severity-enum.patch"
+         },
+         "drupal/datalayer": {
+            "Mark datalayer_requirements() with #[LegacyRequirementsHook] and call it from a runtime requirements hook class, so drush en of any module does not stop with Class \"datalayer_requirements\" does not exist": "patches/datalayer/requirements-legacy-attribute.patch",
+            "Use RequirementSeverity::OK in datalayer_requirements() where core 12 no longer defines REQUIREMENT_OK (the merge request keeps it in the false branch of a class_exists() guard)": "patches/datalayer/requirement-severity-enum.patch"
+         },
+         "drupal/entity_clone": {
+            "Add ^12 to core_version_requirement of entity_clone and entity_clone_extras, which the merge request branch still limits to ^10.3 || ^11, so core 12 does not refuse to install them": "patches/entity_clone/admit-core-12.patch"
+         },
+         "drupal/focal_point": {
+            "Declare core/once for the drupal.focal_point library, whose script calls once() without declaring it, so the script is not output before once on core 12": "patches/focal_point/library-once-dependency.patch",
+            "Issue #3634508: Cast the focal point and the image size to the types that FocalPointManager::saveCropEntity() declares, so the strict_types call in FocalPointEntityHooks does not throw a TypeError on every image save": "patches/focal_point/cast-crop-arguments.patch"
+         },
+         "drupal/geolocation": {
+            "Take the RequirementSeverity enum in the hook_requirements() of the submodule .install files where core 12 no longer defines REQUIREMENT_OK, REQUIREMENT_WARNING and REQUIREMENT_ERROR, and mark geolocation_google_maps_requirements() with #[LegacyRequirementsHook], so /admin/reports/status answers and drush en of any module does not stop with Class \"geolocation_google_maps_requirements\" does not exist": "patches/geolocation/requirements-severity-and-legacy-attribute.patch"
+         },
+         "drupal/image_widget_crop": {
+            "Add ^12 to core_version_requirement of image_widget_crop and image_widget_crop_examples, which the merge request branch still limits to ^9.5 || ^10 || ^11, so core 12 does not refuse to install them": "patches/image_widget_crop/admit-core-12.patch",
+            "Extend FormElementBase instead of FormElement in the image_crop element, because core 12 no longer ships Drupal\\Core\\Render\\Element\\FormElement (the class stopped loading)": "patches/image_widget_crop/form-element-base.patch",
+            "Mark image_widget_crop_requirements() with #[LegacyRequirementsHook] and call it from a runtime requirements hook class, so drush en of any module does not stop with Class \"image_widget_crop_requirements\" does not exist": "patches/image_widget_crop/requirements-legacy-attribute.patch"
+         },
+         "drupal/layout_builder_blocks": {
+            "Add ^12 to core_version_requirement of layout_builder_blocks, which the project update bot merge request branch still limits to ^9.3 || ^10 || ^11, so core 12 does not refuse to install it": "patches/layout_builder_blocks/admit-core-12.patch",
+            "Declare core/jquery and core/drupal for the content_tab library, whose script uses jQuery and Drupal without declaring them, so the script is not output before them on core 12": "patches/layout_builder_blocks/library-dependencies.patch"
+         },
+         "drupal/layout_builder_restrictions": {
+            "Answer the allowed-blocks form opened without a display in the query string with a message, not a fatal error": "patches/layout_builder_restrictions/allowed-blocks-without-display.patch"
+         },
+         "drupal/metatag": {
+            "Mark metatag_requirements() with #[LegacyRequirementsHook] and call it from a runtime requirements hook, so drush en of any module does not stop with Class \"metatag_requirements\" does not exist": "patches/metatag/requirements-legacy-attribute.patch"
+         },
+         "drupal/plugin": {
+            "Take the provider label from the extension.list.module service in the plugin list controller, because core 12 removed ModuleHandler::getName() (/admin/structure/plugin returned 500)": "patches/plugin/list-module-name.patch"
+         },
+         "drupal/scheduler": {
+            "Add ^12 to core_version_requirement of scheduler and scheduler_rules_integration, which the merge request branch still limits to ^10.2 || ^11 and ^9 || ^10 || ^11, so core 12 does not refuse to install them": "patches/scheduler/admit-core-12.patch"
+         },
+         "drupal/schema_metatag": {
+            "Add the SchemaPropertyType attribute class and pass it to the plugin manager, so drush si does not stop with PropertyTypeManager only supports annotation-based discovery on core 12 (the plugin classes keep their annotations, which core 12 still reads while the annotation class is given)": "patches/schema_metatag/property-type-attribute.patch"
+         },
+         "drupal/search_api": {
+            "#3209441 Excerpt fields are not rendered for anonymous users (merge request 178, applies on search_api 1.44.0; includes the fix of #3284807)": "patches/search_api/3209441-search-excerpt-caching-mr178-1.44.0.patch"
+         },
+         "drupal/search_api_solr": {
+            "Mark search_api_solr_requirements() with #[LegacyRequirementsHook] and call it from runtime and install requirements classes, so drush en of any module does not stop with Class \"search_api_solr_requirements\" does not exist": "patches/search_api_solr/requirements-legacy-attribute.patch",
+            "Answer the multisite clone and update forms of an index that is not on a Solr server with a message, not a fatal error": "patches/search_api_solr/multisite-forms-not-solr.patch"
+         },
+         "drupal/simple_menu_icons": {
+            "Save no menu icons CSS while the site is being installed, where the theme registry cannot render the template and an empty file was saved": "patches/simple_menu_icons/skip-css-rebuild-in-installer.patch",
+            "Add the aggregate_target key to the CSS item of hook_css_alter(), which core 12 reads for every file item when it groups CSS (Undefined array key \"aggregate_target\" on every page with CSS aggregation)": "patches/simple_menu_icons/aggregate-target-in-css-item.patch"
+         },
+         "drupal/smart_date": {
+            "Pass the timezone list of SmartDateItem under the choices key of the AllowedValues constraint, which core 12 requires to be an associative array (Event validation threw InvalidArgumentException and the Event add form answered 500)": "patches/smart_date/allowed-values-choices.patch",
+            "Mark smart_date_recur_requirements() with #[LegacyRequirementsHook] and call it from a runtime and update requirements hook class and an install requirements class, so drush en of any module does not stop with Class \"smart_date_recur_requirements\" does not exist": "patches/smart_date/requirements-legacy-attribute.patch"
+         },
+         "drupal/svg_image": {
+            "Call Config::save() without the trusted-data argument in svg_image_uninstall(), which saves with save(TRUE), which core 12 no longer takes": "patches/svg_image/save-without-trusted-data-arg.patch"
+         },
+         "drupal/views_data_export": {
+            "Add ^12 to core_version_requirement of views_data_export, which the merge request branch (plugin attributes) still limits to ^9 || ^10 || ^11, so core 12 does not refuse to install it": "patches/views_data_export/admit-core-12.patch",
+            "Replace FileSystemInterface::EXISTS_REPLACE and EXISTS_ERROR with the FileExists enum in the export display and the drush command, because core 12 no longer defines the constants": "patches/views_data_export/file-exists-enum.patch"
+         },
+         "drupal/webform": {
+            "Remove the languageManager property redeclared without a type in the entity storage, because since core 12.0.0-rc1 ConfigEntityStorage has a typed promoted property of that name and the class stops loading": "patches/webform/entity-storage-language-manager.patch",
+            "Declare core/drupal for the likert and imce.input libraries, whose scripts use Drupal without declaring it, and take select2 4.2.0, which has no jQuery.isArray() call that jQuery 4 removed (jQuery Migrate 4 warns on the webform settings page)": "patches/webform/libraries.patch",
+            "Call .on('autocompleteselect', ...) and .trigger('keyup') instead of the bind() and keyup() shorthands that jQuery 4 deprecates (warnings on /admin/structure/webform)": "patches/webform/jquery-bind-keyup.patch"
+         }
+      }
    },
    "config": {
       "bin-dir": "vendor/bin/",
@@ -213,9 +469,9 @@
          "cweagans/composer-patches": true,
          "drupal/core-composer-scaffold": true,
          "drupal/core-project-message": true,
-         "oomphinc/composer-installers-extender": true,
-         "mglaman/composer-drupal-lenient": true,
-         "symfony/runtime": true
+         "symfony/runtime": true,
+         "php-http/discovery": false,
+         "tbachert/spi": false
       }
    }
 }

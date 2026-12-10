@@ -39,7 +39,7 @@
       "drupal/focal_point": "dev-3634508-drupal-12-readiness#5be29b6099103667990ea13f7a708be5b94243db as 2.2.0",
       "drupal/image_widget_crop": "dev-project-update-bot-only#23b3ecc58950da5397af9d32fc0aca08c0de278a as 3.1.0",
       "drupal/schema_metatag": "dev-drupal12#86f2e8f5c8ddeba479dda751cf9fe2f5f985e73e as 3.2.0",
-      "drupal/field_group": "^5.0.0-beta1",
+      "drupal/field_group": "^5.0",
       "drupal/scheduler": "dev-3596057-support-attribute-discovery#2293b5b2a3bdff24e130adc5c5656f7309cda907 as 2.4.0",
       "drupal/webform": "dev-3603992-drupal-12-keep-drupal-10#c292d23528fcec2c203d5376e2bfa280692c65c8 as 6.4.0",
       "drupal/plugin": "2.15.0",

@@ -24,7 +24,7 @@
       "drupal/search_api_solr": "4.4.x-dev",
       "drupal/token_filter": "2.x-dev",
       "drupal/csv_serialization": "dev-3629655-drupal-12-compatibility-4-x#cfc71af4685f456de148f4634edcc5ebd7d213c9 as 4.1.0",
-      "drupal/easy_breadcrumb": "dev-d12#63d73e791d417badb82cfc231478e17437b7651c as 2.1.0",
+      "drupal/easy_breadcrumb": "^2.0.13",
       "drupal/editor_advanced_link": "dev-3622548-drupal-12-compatibility-2-3-x#69579a48a6ac2373949cd29845abbade332ba500 as 2.4.0",
       "drupal/protected_pages": "dev-3617359-d12-update#ef1564bb5f597250e81e5b1cf743036851b50768 as 3.1.0",
       "drupal/svg_image": "dev-3603443-automated-drupal-12#8da15c31e626d346d1586151cdc2d60e10ac312a as 3.3.0",
@@ -52,10 +52,6 @@
       {
          "type": "vcs",
          "url": "https://git.drupalcode.org/issue/csv_serialization-3629655.git"
-      },
-      {
-         "type": "vcs",
-         "url": "https://git.drupalcode.org/issue/easy_breadcrumb-3597449.git"
       },
       {
          "type": "vcs",

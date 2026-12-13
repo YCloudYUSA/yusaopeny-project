@@ -370,9 +370,6 @@
          "drupal/bootstrap_layout_builder": {
             "Declare core/jquery, core/drupal and core/once for the library of the layout tab script, which uses jQuery, Drupal and once without declaring them, so the script is not output before them on core 12 (a console error on the Layout Builder form)": "patches/bootstrap_layout_builder/library-dependencies.patch"
          },
-         "drupal/bootstrap_styles": {
-            "Declare core/jquery for the libraries whose scripts use jQuery, so the scripts are not output before jQuery on core 12 (jQuery is not defined on Layout Builder pages)": "patches/bootstrap_styles/jquery-dependency.patch"
-         },
          "drupal/core": {
             "Set the open property of a vertical tab's details element with prop() instead of attr(), so jQuery 4 does not warn that the boolean attribute is not set to its lowercased name": "patches/drupal/core/vertical-tabs-open-prop.patch"
          },

@@ -1,0 +1,18 @@
+diff --git a/scheduler.libraries.yml b/scheduler.libraries.yml
+index d24c573..fd87012 100644
+--- a/scheduler.libraries.yml
++++ b/scheduler.libraries.yml
+@@ -10,11 +10,13 @@ default-time:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ default-time-8x:
+   js:
+     js/scheduler_default_time_8x.js: {}
+   dependencies:
+     - core/jquery
++    - core/drupal
+ admin-css:
+   css:
+     component:

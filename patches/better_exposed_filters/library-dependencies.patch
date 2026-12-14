@@ -1,0 +1,12 @@
+diff --git a/better_exposed_filters.libraries.yml b/better_exposed_filters.libraries.yml
+index e7f156a..089095b 100644
+--- a/better_exposed_filters.libraries.yml
++++ b/better_exposed_filters.libraries.yml
+@@ -24,6 +24,7 @@ auto_submit:
+     - core/drupal
+     - core/once
+     - core/drupal.debounce
++    - core/jquery
+ 
+ select_all_none:
+   js:

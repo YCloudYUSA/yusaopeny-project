@@ -1,0 +1,9 @@
+diff --git a/ckeditor5_paste_filter.libraries.yml b/ckeditor5_paste_filter.libraries.yml
+index e8b7e98..f1288d7 100644
+--- a/ckeditor5_paste_filter.libraries.yml
++++ b/ckeditor5_paste_filter.libraries.yml
+@@ -3,3 +3,4 @@ paste_filter:
+     js/build/pasteFilter.js: { minified: true }
+   dependencies:
+     - core/ckeditor5
++    - core/drupal

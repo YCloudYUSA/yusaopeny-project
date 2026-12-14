@@ -1,0 +1,9 @@
+diff --git a/draggableviews.libraries.yml b/draggableviews.libraries.yml
+index 381cc8b..67758d3 100644
+--- a/draggableviews.libraries.yml
++++ b/draggableviews.libraries.yml
+@@ -3,3 +3,4 @@ draggableviews:
+     js/draggableviews.js: {}
+   dependencies:
+     - core/drupal
++    - core/once

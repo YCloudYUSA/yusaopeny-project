@@ -203,7 +203,75 @@
             "type:drupal-drush"
          ]
       },
-      "enable-patching": true
+      "enable-patching": true,
+      "patches": {
+         "drupal/better_exposed_filters": {
+            "Declare core/jquery for the library auto_submit, whose script uses jQuery without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/better_exposed_filters/library-dependencies.patch"
+         },
+         "drupal/blazy": {
+            "Declare core/jquery for the library colorbox, whose script uses jQuery without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/blazy/library-dependencies.patch"
+         },
+         "drupal/bootstrap_layout_builder": {
+            "Declare core/drupal, core/jquery, core/once for the library layout_builder_form_style, whose script uses Drupal, jQuery, once without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/bootstrap_layout_builder/library-dependencies.patch"
+         },
+         "drupal/bootstrap_styles": {
+            "Declare core/drupal, core/jquery, core/once for the libraries plugin.background_color.layout_builder_form, plugin.background_media.build, plugin.border.layout_builder_form, plugin.text_color.layout_builder_form, plugins_groups.border.border_preview, plugins_groups.shadow.shadow_preview, plugins_groups.spacing.spacing_preview, whose scripts use Drupal, jQuery, once without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/bootstrap_styles/library-dependencies.patch"
+         },
+         "drupal/ckeditor5_paste_filter": {
+            "Declare core/drupal for the library paste_filter, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/ckeditor5_paste_filter/library-dependencies.patch"
+         },
+         "drupal/ckeditor5_plugin_pack": {
+            "Declare core/ckeditor5 for the library drupal_powered_by, whose script uses CKEditor 5 without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/ckeditor5_plugin_pack/library-dependencies.patch"
+         },
+         "drupal/custom_formatters": {
+            "Declare core/drupal for the library formatter_form, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/custom_formatters/library-dependencies.patch"
+         },
+         "drupal/draggableviews": {
+            "Declare core/once for the library draggableviews, whose script uses once without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/draggableviews/library-dependencies.patch"
+         },
+         "drupal/editor_advanced_link": {
+            "Declare core/ckeditor5 for the library ckeditor5, whose script uses CKEditor 5 without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/editor_advanced_link/library-dependencies.patch"
+         },
+         "drupal/field_group": {
+            "Declare core/drupal for the libraries details_validation, formatter.details, formatter.fieldset, formatter.html_element, formatter.tabs, tab_validation, tabs_validation, whose scripts use Drupal without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/field_group/library-dependencies.patch"
+         },
+         "drupal/focal_point": {
+            "Declare core/drupal, core/jquery for the library drupal.focal_point_preview, whose script uses Drupal, jQuery without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/focal_point/library-dependencies.patch"
+         },
+         "drupal/fontyourface": {
+            "Declare core/drupal for the library fontyourface.admin, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/fontyourface/library-dependencies.patch"
+         },
+         "drupal/geolocation": {
+            "Declare core/drupal, core/jquery for the libraries geocoder.photon, geolocation.geocoder.api, geolocation.marker_scroll_to_id, geolocation.views.filter.geocoder, geolocation.widgets.html5, location_input.client_location, location_input.geocoder, map_center.client_location, map_center.fitlocations, map_center.fixed_boundaries, map_center.static_location, map_center.viewsBoundaryArgument, map_center.viewsBoundaryFilter, whose scripts use Drupal, jQuery without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/geolocation/library-dependencies.patch"
+         },
+         "drupal/jquery_ui_touch_punch": {
+            "Declare core/jquery for the library touch-punch, whose script uses jQuery without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/jquery_ui_touch_punch/library-dependencies.patch"
+         },
+         "drupal/layout_builder_blocks": {
+            "Declare core/drupal, core/jquery for the library content_tab, whose script uses Drupal, jQuery without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/layout_builder_blocks/library-dependencies.patch"
+         },
+         "drupal/openy_carnation": {
+            "Declare core/drupal, core/jquery for the libraries expand_locations, matchheight, whose scripts use Drupal, jQuery without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/openy_carnation/library-dependencies.patch"
+         },
+         "drupal/openy_repeat": {
+            "Declare core/drupalSettings, core/jquery for the libraries openy_repeat, openy_repeat.locations, whose scripts use drupalSettings, jQuery without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/openy_repeat/library-dependencies.patch"
+         },
+         "drupal/rabbit_hole": {
+            "Declare core/drupal for the library node-form, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/rabbit_hole/library-dependencies.patch"
+         },
+         "drupal/scheduler": {
+            "Declare core/drupal for the libraries default-time, default-time-8x, whose scripts use Drupal without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/scheduler/library-dependencies.patch"
+         },
+         "drupal/views_data_export": {
+            "Declare core/drupal for the library views_data_export, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/views_data_export/library-dependencies.patch"
+         },
+         "drupal/webform": {
+            "Declare core/drupal, core/jquery, core/once for the libraries imce.input, webform.behaviors, webform.element.codemirror, webform.element.likert, webform.element.multiple, webform.element.options, webform.element.range, webform.element.rating, webform.element.signature, webform.element.tableselect, webform.element.text_format, webform.element.time, webform.filter, webform.help, webform_jqueryui_datepicker.element, webform_share.admin, webform_ui, whose scripts use Drupal, jQuery, once without declaring them, so the library dependency resolver of core 11.5 does not output them before the libraries that provide those globals": "patches/webform/library-dependencies.patch"
+         },
+         "drupal/y_donate": {
+            "Declare core/drupal for the library online-express, whose script uses Drupal without declaring it, so the library dependency resolver of core 11.5 does not output it before the libraries that provide those globals": "patches/y_donate/library-dependencies.patch"
+         }
+      }
    },
    "config": {
       "bin-dir": "vendor/bin/",

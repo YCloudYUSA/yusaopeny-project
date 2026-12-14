@@ -1,0 +1,107 @@
+diff --git a/geolocation.libraries.yml b/geolocation.libraries.yml
+index 2336f71..53264a1 100644
+--- a/geolocation.libraries.yml
++++ b/geolocation.libraries.yml
+@@ -20,6 +20,8 @@ geolocation.geocoder.api:
+   dependencies:
+     - core/once
+     - jquery_ui_autocomplete/autocomplete
++    - core/drupal
++    - core/jquery
+ 
+ geolocation.widget.api:
+   version: 8.x-3.x
+@@ -68,26 +70,39 @@ geolocation.commonmap:
+ map_center.static_location:
+   js:
+     js/MapCenter/static-location.js: {}
++  dependencies:
++    - core/drupal
+ 
+ map_center.fitlocations:
+   js:
+     js/MapCenter/fitlocations.js: {}
++  dependencies:
++    - core/drupal
+ 
+ map_center.fixed_boundaries:
+   js:
+     js/MapCenter/fixedBoundaries.js: {}
++  dependencies:
++    - core/drupal
+ 
+ map_center.client_location:
+   js:
+     js/MapCenter/client-location.js: {}
++  dependencies:
++    - core/drupal
+ 
+ map_center.viewsBoundaryFilter:
+   js:
+     js/MapCenter/viewsBoundaryFilter.js: {}
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ map_center.viewsBoundaryArgument:
+   js:
+     js/MapCenter/viewsBoundaryArgument.js: {}
++  dependencies:
++    - core/drupal
+ 
+ 
+ #
+@@ -99,6 +114,7 @@ location_input.client_location:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ location_input.geocoder:
+   js:
+@@ -107,6 +123,7 @@ location_input.geocoder:
+     - geolocation/geolocation.geocoder.api
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ #
+ #
+@@ -121,6 +138,8 @@ geolocation.views.filter.geocoder:
+     js/geolocation-views-filter-geocoder.js: {}
+   dependencies:
+     - geolocation/geolocation.geocoder.api
++    - core/drupal
++    - core/jquery
+ 
+ #
+ #
+@@ -136,6 +155,9 @@ geolocation.widgets.html5:
+       css/geolocation-widget-html5.css: {}
+   js:
+     js/geolocation-widget-html5.js: {}
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ #
+ # Map Features
+@@ -145,3 +167,6 @@ geolocation.widgets.html5:
+ geolocation.marker_scroll_to_id:
+   js:
+     js/MapFeature/geolocation-marker-scroll-to-id.js: {}
++  dependencies:
++    - core/drupal
++    - core/jquery
+diff --git a/modules/geolocation_leaflet/geolocation_leaflet.libraries.yml b/modules/geolocation_leaflet/geolocation_leaflet.libraries.yml
+index 92fba72..b723617 100644
+--- a/modules/geolocation_leaflet/geolocation_leaflet.libraries.yml
++++ b/modules/geolocation_leaflet/geolocation_leaflet.libraries.yml
+@@ -86,6 +86,7 @@ geocoder.photon:
+     - core/once
+     - core/jquery
+     - geolocation/geolocation.geocoder.api
++    - core/drupal
+ 
+ #
+ # Map Features

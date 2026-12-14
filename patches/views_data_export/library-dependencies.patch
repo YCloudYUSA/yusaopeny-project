@@ -1,0 +1,9 @@
+diff --git a/views_data_export.libraries.yml b/views_data_export.libraries.yml
+index 8556799..f71f8ec 100644
+--- a/views_data_export.libraries.yml
++++ b/views_data_export.libraries.yml
+@@ -7,3 +7,4 @@ views_data_export:
+     js/views_data_export_auto_download.js: {}
+   dependencies:
+     - core/once
++    - core/drupal

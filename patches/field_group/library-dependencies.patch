@@ -1,0 +1,57 @@
+diff --git a/field_group.libraries.yml b/field_group.libraries.yml
+index d7cb437..460b64d 100644
+--- a/field_group.libraries.yml
++++ b/field_group.libraries.yml
+@@ -23,6 +23,7 @@ formatter.html_element:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ formatter.fieldset:
+   js:
+@@ -30,6 +31,7 @@ formatter.fieldset:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ formatter.details:
+   js:
+@@ -37,6 +39,7 @@ formatter.details:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ formatter.tabs:
+   js:
+@@ -44,6 +47,7 @@ formatter.tabs:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ element.horizontal_tabs:
+   js:
+@@ -63,6 +67,7 @@ details_validation:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ tab_validation:
+   js:
+@@ -70,6 +75,7 @@ tab_validation:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal
+ 
+ tabs_validation:
+   js:
+@@ -77,3 +83,4 @@ tabs_validation:
+   dependencies:
+     - core/jquery
+     - core/once
++    - core/drupal

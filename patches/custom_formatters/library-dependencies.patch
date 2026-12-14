@@ -1,0 +1,9 @@
+diff --git a/custom_formatters.libraries.yml b/custom_formatters.libraries.yml
+index 77f21af..02aebfe 100644
+--- a/custom_formatters.libraries.yml
++++ b/custom_formatters.libraries.yml
+@@ -9,3 +9,4 @@ formatter_form:
+   dependencies:
+     - core/claro
+     - core/once
++    - core/drupal

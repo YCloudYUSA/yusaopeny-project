@@ -1,0 +1,9 @@
+diff --git a/y_donate.libraries.yml b/y_donate.libraries.yml
+index 7039411..95b8e61 100644
+--- a/y_donate.libraries.yml
++++ b/y_donate.libraries.yml
+@@ -5,3 +5,4 @@ online-express:
+   dependencies:
+     - core/jquery
+     - core/jquery.once
++    - core/drupal

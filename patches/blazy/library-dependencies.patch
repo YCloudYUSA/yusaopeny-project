@@ -1,0 +1,12 @@
+diff --git a/blazy.libraries.yml b/blazy.libraries.yml
+index b0c6997..f6ec4dd 100644
+--- a/blazy.libraries.yml
++++ b/blazy.libraries.yml
+@@ -283,6 +283,7 @@ colorbox:
+     - blazy/drupal
+     - blazy/ratio
+     - colorbox/colorbox
++    - core/jquery
+ 
+ # A decent altenative for the deprecated photobox, and too old colorbox.
+ # Cannot depend on its module due to libraries and loader are not separated.

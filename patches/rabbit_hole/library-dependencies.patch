@@ -1,0 +1,9 @@
+diff --git a/modules/rh_node/rh_node.libraries.yml b/modules/rh_node/rh_node.libraries.yml
+index 6b91211..9d62f7f 100644
+--- a/modules/rh_node/rh_node.libraries.yml
++++ b/modules/rh_node/rh_node.libraries.yml
+@@ -3,3 +3,4 @@ node-form:
+     rh-node.js: {}
+   dependencies:
+     - core/jquery
++    - core/drupal

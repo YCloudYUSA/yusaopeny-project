@@ -1,0 +1,71 @@
+diff --git a/bootstrap_styles.libraries.yml b/bootstrap_styles.libraries.yml
+index 058816e..149b0ba 100644
+--- a/bootstrap_styles.libraries.yml
++++ b/bootstrap_styles.libraries.yml
+@@ -67,16 +67,25 @@ theme.dark:
+ plugins_groups.spacing.spacing_preview:
+   js:
+     js/plugins_groups/spacing/spacing-preview.js: { }
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ # border
+ plugins_groups.border.border_preview:
+   js:
+     js/plugins_groups/border/border-preview.js: { }
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ # shadow
+ plugins_groups.shadow.shadow_preview:
+   js:
+     js/plugins_groups/shadow/shadow-preview.js: { }
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ # Plugins.
+ # background_color
+@@ -88,6 +97,9 @@ plugin.background_color.layout_builder_form:
+     js/plugins/background_color/layout-builder-form.js: { }
+   dependencies:
+     - bootstrap_styles/bs_yiq
++    - core/drupal
++    - core/jquery
++    - core/once
+ 
+ plugin.background_color.build:
+   css:
+@@ -101,6 +113,9 @@ plugin.background_media.build:
+       css/build/plugins/background-media.css: { }
+   js:
+     js/plugins/background_media/build.js: { }
++  dependencies:
++    - core/drupal
++    - core/jquery
+ 
+ # text_color
+ plugin.text_color.layout_builder_form:
+@@ -111,6 +126,9 @@ plugin.text_color.layout_builder_form:
+     js/plugins/text_color/layout-builder-form.js: { }
+   dependencies:
+     - bootstrap_styles/bs_yiq
++    - core/drupal
++    - core/jquery
++    - core/once
+ 
+ plugin.text_color.build:
+   css:
+@@ -157,6 +175,10 @@ plugin.border.layout_builder_form:
+       css/bs_example_classes/border-classes.css: { }
+   js:
+     js/plugins/border/layout-builder-form.js: { }
++  dependencies:
++    - core/drupal
++    - core/jquery
++    - core/once
+ 
+ plugin.border.build:
+   css:

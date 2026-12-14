@@ -1,0 +1,11 @@
+diff --git a/focal_point.libraries.yml b/focal_point.libraries.yml
+index 4adbf88..5e7f6cc 100644
+--- a/focal_point.libraries.yml
++++ b/focal_point.libraries.yml
+@@ -25,3 +25,6 @@ drupal.focal_point_preview:
+   css:
+     theme:
+       css/focal_point_preview.css: {}
++  dependencies:
++    - core/drupal
++    - core/jquery

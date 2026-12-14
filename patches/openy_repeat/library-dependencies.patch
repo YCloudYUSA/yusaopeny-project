@@ -1,0 +1,20 @@
+diff --git a/openy_repeat.libraries.yml b/openy_repeat.libraries.yml
+index 8e1e4b5..005fc6b 100644
+--- a/openy_repeat.libraries.yml
++++ b/openy_repeat.libraries.yml
+@@ -19,6 +19,7 @@ openy_repeat:
+     - openy_system/moment
+     - openy_repeat/bootstrap-datepicker
+     - openy_repeat/openy_repeat.natsort
++    - core/drupalSettings
+ 
+ bootstrap-datepicker:
+   version: 0.2
+@@ -41,6 +42,7 @@ openy_repeat.locations:
+     - core/drupal
+     - core/once
+     - openy_system/openy_system.cards
++    - core/jquery
+ 
+ openy_repeat.natsort:
+   version: 1.0

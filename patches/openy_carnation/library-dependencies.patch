@@ -1,0 +1,18 @@
+diff --git a/openy_carnation.libraries.yml b/openy_carnation.libraries.yml
+index fc98c0a..13aaa22 100644
+--- a/openy_carnation.libraries.yml
++++ b/openy_carnation.libraries.yml
+@@ -67,6 +67,8 @@ matchheight:
+   dependencies:
+     - core/drupalSettings
+     - openy_system/jquery.matchHeight
++    - core/drupal
++    - core/jquery
+ 
+ expand_locations:
+   version: 1.x
+@@ -74,3 +76,4 @@ expand_locations:
+     dist/js/openy_carnation_expand_locations.js: {}
+   dependencies:
+     - core/jquery
++    - core/drupal

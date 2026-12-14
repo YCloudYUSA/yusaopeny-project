@@ -1,0 +1,9 @@
+diff --git a/jquery_ui_touch_punch.libraries.yml b/jquery_ui_touch_punch.libraries.yml
+index 127cd20..2f9bd0b 100644
+--- a/jquery_ui_touch_punch.libraries.yml
++++ b/jquery_ui_touch_punch.libraries.yml
+@@ -6,3 +6,4 @@ touch-punch:
+     /libraries/jquery-ui-touch-punch/jquery.ui.touch-punch.min.js: { minified: true }
+   dependencies:
+     - jquery_ui/core
++    - core/jquery

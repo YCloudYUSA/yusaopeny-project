@@ -1,0 +1,9 @@
+diff --git a/fontyourface.libraries.yml b/fontyourface.libraries.yml
+index cc67c0f..3c47b80 100644
+--- a/fontyourface.libraries.yml
++++ b/fontyourface.libraries.yml
+@@ -7,3 +7,4 @@ fontyourface.admin:
+     js/fontyourface.admin.js: {}
+   dependencies:
+     - core/jquery
++    - core/drupal

@@ -15,7 +15,6 @@
       "drupal/dropzonejs": "2.x-dev",
       "library-dropzone/dropzone": "5.9.3",
       "drupal/entity": "1.x-dev",
-      "drupal/exif_orientation": "1.x-dev",
       "drupal/jquery_ui": "1.x-dev",
       "drupal/metatag": "~2.2.8",
       "drupal/paragraphs": "1.x-dev",

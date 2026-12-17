@@ -18,7 +18,6 @@
       "drupal/jquery_ui": "1.x-dev",
       "drupal/metatag": "~2.2.8",
       "drupal/paragraphs": "1.x-dev",
-      "drupal/redirect": "1.x-dev",
       "drupal/search_api": "^1.44.0",
       "drupal/search_api_solr": "4.4.x-dev",
       "drupal/token_filter": "2.x-dev",

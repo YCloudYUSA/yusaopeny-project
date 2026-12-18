@@ -12,7 +12,6 @@
       "drupal/rabbit_hole": "1.x-dev",
       "drupal/address": "2.1.x-dev",
       "drupal/ckeditor5_paste_filter": "1.1.x-dev",
-      "drupal/dropzonejs": "2.x-dev",
       "library-dropzone/dropzone": "5.9.3",
       "drupal/entity": "1.x-dev",
       "drupal/jquery_ui": "1.x-dev",

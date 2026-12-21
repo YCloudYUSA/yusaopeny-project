@@ -26,6 +26,15 @@ The [Y USA Open Y Project](https://ycloud.y.org/open-y-association-websites) is 
 
 ## Requirements
 
+The `main` branch builds the Drupal 12 line of the distribution. For Drupal 11, use the `11.5.x` branch.
+
+- **PHP**: 8.5 (recommended 8.5.13), compiled with argon2 support for password hashing
+- **Composer**: 2.1 or higher
+- **Database**: MySQL 8.0+ or MariaDB 10.11+
+- **Web Server**: Apache 2.4.7+ (with `mod_rewrite` and `mod_headers`) or Nginx
+
+See the [YMCA Website Services server requirements](https://ds-docs.y.org/docs/development/server-requirements/) and the [Drupal system requirements](https://www.drupal.org/docs/getting-started/system-requirements).
+
 ### Composer    
 If you do not have [Composer](http://getcomposer.org/), you may install it by following the [official instructions](https://getcomposer.org/download/). For usage, see [the documentation](https://getcomposer.org/doc/).
 

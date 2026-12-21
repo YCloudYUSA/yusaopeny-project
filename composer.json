@@ -10,7 +10,6 @@
       "drupal/core": "^12",
       "drupal/datetime_flatpickr": "^3.0",
       "drupal/rabbit_hole": "1.x-dev",
-      "drupal/address": "2.1.x-dev",
       "drupal/ckeditor5_paste_filter": "1.1.x-dev",
       "library-dropzone/dropzone": "5.9.3",
       "drupal/entity": "1.x-dev",
@@ -38,8 +37,7 @@
       "drupal/webform": "dev-3603992-drupal-12-keep-drupal-10#c292d23528fcec2c203d5376e2bfa280692c65c8 as 6.4.0",
       "drupal/plugin": "2.15.0",
       "drupal/config_update": "2.1.0",
-      "drupal/views_infinite_scroll": "2.1.0",
-      "drupal/daterange_compact": "2.2.0"
+      "drupal/views_infinite_scroll": "2.1.0"
    },
    "minimum-stability": "dev",
    "prefer-stable": true,
@@ -177,19 +175,6 @@
                "type": "git",
                "url": "https://git.drupalcode.org/issue/views_infinite_scroll-3604782.git",
                "reference": "51ae1e89c3572907be431e47030578214d12a840"
-            }
-         }
-      },
-      {
-         "type": "package",
-         "package": {
-            "name": "drupal/daterange_compact",
-            "version": "2.2.0",
-            "type": "drupal-module",
-            "source": {
-               "type": "git",
-               "url": "https://git.drupalcode.org/issue/daterange_compact-3629657.git",
-               "reference": "6b69de6d922579c2468b85cca75388099ac93f6d"
             }
          }
       },

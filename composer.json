@@ -24,7 +24,7 @@
       "drupal/svg_image": "dev-3603443-automated-drupal-12#8da15c31e626d346d1586151cdc2d60e10ac312a as 3.3.0",
       "drupal/addtoany": "dev-3629641-drupal-12-compatibility#03fd2c1d6e07d60a9b60d9610193a982d21c0dd5 as 2.1.0",
       "drupal/entity_clone": "dev-project-update-bot-only#33db72d47be3f40fb83e41dcd2e6bf0dbff33c9e as 2.3.0",
-      "drupal/node_revision_delete": "dev-project-update-bot-only#cdfb850164a052b2773f747d029bcfd47a5acffb as 2.2.0",
+      "drupal/node_revision_delete": "2.2.0",
       "drupal/views_data_export": "dev-3456943-php-attributes#79edfe845b243c3bbc05a56bd65cb5bc828e11fd as 1.11.0",
       "drupal/bootstrap_layout_builder": "2.3.0",
       "drupal/datalayer": "2.2.0",
@@ -67,10 +67,6 @@
       },
       {
          "type": "vcs",
-         "url": "https://git.drupalcode.org/issue/node_revision_delete-3601572.git"
-      },
-      {
-         "type": "vcs",
          "url": "https://git.drupalcode.org/issue/views_data_export-3456943.git"
       },
       {
@@ -98,6 +94,19 @@
                "type": "git",
                "url": "https://git.drupalcode.org/issue/bootstrap_layout_builder-3629648.git",
                "reference": "de9b20a1eab1b35abf9b5e41ea2cf94c535e5a00"
+            }
+         }
+      },
+      {
+         "type": "package",
+         "package": {
+            "name": "drupal/node_revision_delete",
+            "version": "2.2.0",
+            "type": "drupal-module",
+            "source": {
+               "type": "git",
+               "url": "https://github.com/YCloudYUSA/node_revision_delete.git",
+               "reference": "cdfb850164a052b2773f747d029bcfd47a5acffb"
             }
          }
       },
